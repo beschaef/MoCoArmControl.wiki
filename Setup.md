@@ -1,0 +1,4 @@
+- install nxt (clone nxt-repo)
+
+- add udev rule
+`SUBSYSTEM=="usb", ACTION=="add", ATTR{idVendor}=="0694", ATTR{idProduct}=="0002", SYMLINK+="legonxt-%k", GROUP="legonxt", MODE="0660"`
